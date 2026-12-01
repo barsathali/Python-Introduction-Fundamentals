@@ -1,0 +1,9 @@
+applicant_id,name,age,height_m,weight_kg,smoker,policy_years
+I001,Anu,25,1.62,55,no,10
+I002,Ben,38,1.75,92,yes,20
+I003,Chitra,52,1.58,78,no,15
+I004,Deepak,44,1.80,72,no,10
+I005,Farah,63,1.60,68,yes,5
+I006,Ganesh,31,1.70,95,no,20
+I007,Hema,29,1.55,42,no,15
+I008,Iqbal,47,1.72,84,yes,10

@@ -1,0 +1,8 @@
+age,income,emi,score,employment,loans,expected
+29,65000,12000,780,salaried,1,APPROVED
+19,70000,10000,810,salaried,0,REJECTED
+35,0,0,720,salaried,0,REJECTED
+27,42000,26000,680,contract,2,REJECTED
+45,72000,18000,950,salaried,1,REJECTED
+60,55000,10000,750,salaried,1,APPROVED
+-2,50000,10000,700,salaried,1,REJECTED

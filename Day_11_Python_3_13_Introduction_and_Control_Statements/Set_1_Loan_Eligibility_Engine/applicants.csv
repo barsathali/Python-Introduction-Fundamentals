@@ -1,0 +1,11 @@
+applicant_id,name,age,monthly_income,monthly_emi,credit_score,employment_type,existing_loans
+L001,Asha,29,65000,12000,780,salaried,1
+L002,Bala,42,48000,18000,690,self_employed,2
+L003,Charan,19,70000,10000,810,salaried,0
+L004,Divya,35,0,0,720,salaried,0
+L005,Eshan,51,90000,25000,610,self_employed,3
+L006,Fathima,60,55000,10000,750,salaried,1
+L007,Gokul,27,42000,26000,680,contract,2
+L008,Harini,33,80000,15000,850,salaried,0
+L009,Irfan,-2,50000,10000,700,salaried,1
+L010,Jaya,45,72000,18000,900,self_employed,1
