@@ -1,0 +1,23 @@
+ATTENDANCE REPORT GENERATOR
+Asha dictionary value
+Python course dictionary value
+
+LINE VALIDATION
+VALID   L101/Asha2024-03-01P -> AttendanceRecord(learner_id='L101', date='2024-03-01', status='P', course_code='PY101')
+VALID   L102/Ravi Das2024-03-01P -> AttendanceRecord(learner_id='L102', date='2024-03-01', status='P', course_code='PY101')
+INVALID L10X/Bad2024-03-01P -> invalid learner ID
+INVALID L103/NoDateP -> line is too short for name, date and status
+VALID   L102/Ravi Das2024-03-01A -> AttendanceRecord(learner_id='L102', date='2024-03-01', status='A', course_code='PY101')
+
+              ATTENDANCE REPORT - Python Foundations              
+------------------------------------------------------------------
+Learner ID    Learner Name                          Date    Status
+------------------------------------------------------------------
+L101          Asha                            2024-03-01         P
+L102          Ravi Das                        2024-03-01         P
+L102          Ravi Das                        2024-03-01         A
+------------------------------------------------------------------
+                                 Attendance percentage:  66.67%
+
+FROZEN RECORD
+Modification rejected: FrozenInstanceError

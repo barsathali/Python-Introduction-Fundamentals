@@ -1,0 +1,29 @@
+INVOICE TEXT FORMATTER
+INVOICE: INV-2026-001
+Customer: Asha Kumar
+----------------------------------------------------------------
+Item                           Qty   Unit price     Line total
+----------------------------------------------------------------
+Laptop stand                     2     1,250.00       2,500.00
+USB-C cable                      3       450.00       1,350.00
+Wireless mouse                   1       899.00         899.00
+----------------------------------------------------------------
+                                         Subtotal ₹4,749.00
+                                        Tax (18%) ₹854.82
+                                      Grand total ₹5,603.82
+
+str(invoice): Invoice INV-2026-001 for Asha Kumar: ₹5,603.82
+repr(invoice): Invoice(invoice_no='INV-2026-001', customer='Asha Kumar', lines=[InvoiceLine(description='Laptop stand', quantity=2, unit_price=1250.0), InvoiceLine(description='USB-C cable', quantity=3, unit_price=450.0), InvoiceLine(description='Wireless mouse', quantity=1, unit_price=899.0)])
+str(line): Laptop stand x 2: ₹2,500.00
+repr(line): InvoiceLine(description='Laptop stand', quantity=2, unit_price=1250.0)
+BENCHMARK: 1,000 LINE ITEMS
+Method            Seconds   Characters
++=               0.000097        31000
+join()           0.000140        31000
+StringIO         0.000070        31000
+
+PRINTABLE PROTOCOL
+InvoicePrintable: ready to print
+ReportPrintable: ready to print
+
+Tax rate: 18% (typing.Final)

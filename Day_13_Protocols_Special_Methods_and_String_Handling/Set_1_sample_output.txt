@@ -1,0 +1,28 @@
+CUSTOMER MASTER DE-DUPLICATION
+Received: 3 records
+Unique by normalized email: 2
+- Asha Kumar <asha@example.com> | repr=Customer(name='Asha Kumar', email='asha@example.com')
+- Ravi Das <ravi@example.com> | repr=Customer(name='Ravi Das', email='ravi@example.com')
+
+VALUE OBJECTS
+Regular class has __dict__: True
+Frozen dataclass hash: 8873672167228625668
+NamedTuple is tuple-like: True
+Shallow sizes (bytes): class=48, frozen=48, NamedTuple=56
+Sizes are interpreter-dependent and exclude referenced objects.
+
+STRING HANDLING
+Original remains: '  aSHA   kumAR  '
+Cleaned: 'Asha Kumar'
+Split name: ('Asha', 'Kumar')
+Masked phone: ********3210
+Equal values: True; identical objects: False
+Use == for values; do not depend on interning or id().
+
+PROTOCOL
+Email to asha@example.com: Welcome!
+SMS to asha@example.com: Welcome!
+
+CLASS AND STATIC METHODS
+Meena Rao <meena@example.com>
+Email valid: True
