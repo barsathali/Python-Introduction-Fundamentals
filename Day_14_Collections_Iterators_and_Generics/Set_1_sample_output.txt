@@ -1,0 +1,28 @@
+Input tickets: 30
+Unique tickets: 27; duplicates removed: 3
+
+Sorted tickets (priority desc, time asc, number asc) – first 8:
+1001 | P5 | 09:00 | asha | Cannot login
+1008 | P5 | 09:49 | farah | Page not loading
+1014 | P5 | 10:31 | liam | Payment failed
+1015 | P5 | 10:38 | maya | App crash
+1022 | P5 | 11:27 | tariq | App is slow
+1025 | P5 | 11:48 | wendy | Cannot login
+1002 | P4 | 09:07 | ben | Payment failed
+1006 | P4 | 09:35 | ella | Invoice missing
+
+Heap service order – first 8:
+1001 | P5 | asha | Cannot login
+1008 | P5 | farah | Page not loading
+1014 | P5 | liam | Payment failed
+1015 | P5 | maya | App crash
+1022 | P5 | tariq | App is slow
+1025 | P5 | wendy | Cannot login
+1002 | P4 | ben | Payment failed
+1006 | P4 | ella | Invoice missing
+
+Tickets per category: {'Access': 6, 'Account': 4, 'Billing': 7, 'Performance': 3, 'Shipping': 2, 'Technical': 5}
+Tickets per user: {'asha': 1, 'ben': 2, 'cara': 1, 'david': 1, 'ella': 1, 'farah': 1, 'george': 1, 'hari': 1, 'isha': 1, 'james': 1, 'kavya': 1, 'liam': 1, 'maya': 1, 'noah': 1, 'olivia': 1, 'priya': 1, 'quinn': 1, 'rahul': 1, 'sara': 1, 'tariq': 1, 'uma': 1, 'vikram': 1, 'wendy': 1, 'xavier': 1, 'yara': 1, 'zane': 1}
+
+Unresolved tickets: 22
+First 5 unresolved numbers: [1001, 1002, 1004, 1006, 1007]

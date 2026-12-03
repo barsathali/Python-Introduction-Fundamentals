@@ -1,0 +1,41 @@
+Inventory by SKU:
+SKU-101: Keyboard, 18 units
+SKU-102: Mouse, 4 units
+SKU-103: Desk Chair, 12 units
+SKU-104: Notebook, 35 units
+SKU-105: Pen Set, 9 units
+SKU-107: Webcam, 3 units
+
+Sorted products (category, quantity desc, name):
+Electronics | 18 | Keyboard
+Electronics |  4 | Mouse
+Electronics |  3 | Webcam
+Furniture | 12 | Desk Chair
+Stationery | 35 | Notebook
+Stationery |  9 | Pen Set
+
+Low-stock products:
+SKU-102: Mouse (4/10)
+SKU-105: Pen Set (9/12)
+SKU-107: Webcam (3/6)
+
+Recent stock movements:
+ADD SKU-101: 18
+ADD SKU-102: 5
+ADD SKU-103: 12
+ADD SKU-104: 40
+ADD SKU-105: 9
+ADD SKU-106: 7
+UPDATE SKU-102: 5 -> 4
+UPDATE SKU-104: 40 -> 35
+REMOVE SKU-106: 7
+ADD SKU-107: 3
+
+Product repository count: 6
+Supplier repository: North Star Supplies
+Product total_ordering check: True
+
+Integer caching / identity example:
+a == b: True; a is b: True
+c == d: True; c is d: False
+Use == for numeric value comparison; integer identity caching is implementation-dependent.

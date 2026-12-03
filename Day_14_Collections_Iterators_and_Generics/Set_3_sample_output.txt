@@ -1,0 +1,50 @@
+Registrations received: 12
+Unique registrations: 11
+Duplicates removed: 1
+
+Waitlist promotion order (senior first, then registration time):
+Senior  | 08:00 | L01 | Asha
+Senior  | 08:02 | L03 | Charan
+Senior  | 08:03 | L04 | Divya
+Senior  | 08:05 | L06 | Farah
+Senior  | 08:08 | L08 | Hema
+Senior  | 08:09 | L09 | Imran
+Regular | 08:01 | L02 | Bala
+Regular | 08:04 | L05 | Eshan
+Regular | 08:07 | L07 | Gokul
+Regular | 08:10 | L10 | Jaya
+Regular | 08:11 | L11 | Kiran
+
+Final roster (course, score desc, name):
+Data Analytics | 94 | Hema
+Data Analytics | 91 | Eshan
+Data Analytics | 90 | Jaya
+Data Analytics | 89 | Farah
+Data Analytics | 85 | Charan
+Python Advanced | 95 | Divya
+Python Advanced | 92 | Asha
+Python Advanced | 88 | Bala
+Python Advanced | 87 | Imran
+Python Advanced | 83 | Kiran
+Python Advanced | 79 | Gokul
+
+Comparator-style total_ordering check:
+Divya ranks before Asha: True
+
+Lazy learner batches (size 4):
+Batch 1: ['Asha', 'Charan', 'Divya', 'Farah']
+Batch 2: ['Hema', 'Imran', 'Bala', 'Eshan']
+Batch 3: ['Gokul', 'Jaya', 'Kiran']
+
+Prerequisite eligibility:
+Asha: Eligible
+Bala: Not eligible (missing: Programming Logic)
+Charan: Eligible
+Divya: Eligible
+Eshan: Eligible
+Farah: Eligible
+Gokul: Not eligible (missing: Python Basics)
+Hema: Eligible
+Imran: Eligible
+Jaya: Eligible
+Kiran: Eligible
